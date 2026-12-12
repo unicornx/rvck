@@ -1,12 +1,12 @@
 # 中兴通讯 提交列表（纯文本视图）
 # 共 579 个提交
-# 生成时间: 2026-12-11 16:50:37
+# 生成时间: 2026-12-12 17:08:15
 #
 # 格式: 提交哈希 | 日期 | 原始作者 | 标题
 ------------------------------------------------------------------------------------------------------------------------
-63b391c3 | 2026-12-11 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches
-d16226de | 2026-12-11 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit
-e3b35f23 | 2026-12-11 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config
+bea4e038 | 2026-12-12 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches
+96650a04 | 2026-12-12 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit
+28fa0581 | 2026-12-12 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config
 849f8929 | 2025-09-10 | Chen Pei | ACPI: SPCR: Add support for DBG2 RISC-V SBI port subtype
 c14fdee9 | 2025-10-24 | Punit Agrawal | ACPI: SPCR: Check for table version when using precise baudrate
 16e749be | 2025-09-13 | Chen Pei | ACPI: SPCR: Support Precise Baud Rate field
