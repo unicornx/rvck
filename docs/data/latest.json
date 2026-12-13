@@ -3833,10 +3833,10 @@
       "deletions": 9541,
       "commits": [
         {
-          "hash": "bea4e0386a7d10a029e25ece1fefddb2d3aca78b",
+          "hash": "31cd373a02120150e8e946fbd6e7a76b81c745b3",
           "author_name": "Ben Dooks",
           "author_email": "ben.dooks@codethink.co.uk",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] riscv: save the SR_SUM status over switches",
           "insertions": 0,
           "deletions": 0,
@@ -3850,10 +3850,10 @@
           ]
         },
         {
-          "hash": "96650a04fa467d673aa8e699007d1a8f07d91a35",
+          "hash": "2bfce01842a538186459d23170f1e59098ccd538",
           "author_name": "Atish Patra",
           "author_email": "atishp@rivosinc.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit",
           "insertions": 0,
           "deletions": 0,
@@ -3866,10 +3866,10 @@
           ]
         },
         {
-          "hash": "28fa0581ccd52d8b0880fde801c683a82ed1f35c",
+          "hash": "66162e791389554cdc47093af1e466eed34e85c6",
           "author_name": "Mayuresh Chitale",
           "author_email": "mchitale@ventanamicro.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:19 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Add kvm_vcpu_config",
           "insertions": 0,
           "deletions": 0,
@@ -12979,10 +12979,10 @@
       "deletions": 20293,
       "commits": [
         {
-          "hash": "c0dc75970151c9a63d16fd575066d91caf8dd74d",
+          "hash": "93c7f1cc89bbc02bf5932ae6244ebfb8d689b67e",
           "author_name": "Xie Bo",
           "author_email": "xb@ultrarisc.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration",
           "insertions": 0,
           "deletions": 0,
@@ -12994,10 +12994,10 @@
           ]
         },
         {
-          "hash": "ec776fc3d7f1724d654ab92f13767fe5aac00192",
+          "hash": "aba66994bf386cdbb5aa320cd78870838d84a8fe",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -13010,10 +13010,10 @@
           ]
         },
         {
-          "hash": "a825adc3e4b725dbcfe50bc06978739399ea2a82",
+          "hash": "8e3faa1fcbdff090c746d2d081076170d5f56098",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:19 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -31992,10 +31992,10 @@
       "deletions": 826,
       "commits": [
         {
-          "hash": "c0dc75970151c9a63d16fd575066d91caf8dd74d",
+          "hash": "93c7f1cc89bbc02bf5932ae6244ebfb8d689b67e",
           "author_name": "Xie Bo",
           "author_email": "xb@ultrarisc.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration",
           "insertions": 0,
           "deletions": 0,
@@ -35843,10 +35843,10 @@
       "deletions": 9541,
       "commits": [
         {
-          "hash": "bea4e0386a7d10a029e25ece1fefddb2d3aca78b",
+          "hash": "31cd373a02120150e8e946fbd6e7a76b81c745b3",
           "author_name": "Ben Dooks",
           "author_email": "ben.dooks@codethink.co.uk",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] riscv: save the SR_SUM status over switches",
           "insertions": 0,
           "deletions": 0,
@@ -35860,10 +35860,10 @@
           ]
         },
         {
-          "hash": "96650a04fa467d673aa8e699007d1a8f07d91a35",
+          "hash": "2bfce01842a538186459d23170f1e59098ccd538",
           "author_name": "Atish Patra",
           "author_email": "atishp@rivosinc.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit",
           "insertions": 0,
           "deletions": 0,
@@ -35876,10 +35876,10 @@
           ]
         },
         {
-          "hash": "28fa0581ccd52d8b0880fde801c683a82ed1f35c",
+          "hash": "66162e791389554cdc47093af1e466eed34e85c6",
           "author_name": "Mayuresh Chitale",
           "author_email": "mchitale@ventanamicro.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:19 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Add kvm_vcpu_config",
           "insertions": 0,
           "deletions": 0,
@@ -44989,10 +44989,10 @@
       "deletions": 25639,
       "commits": [
         {
-          "hash": "c0dc75970151c9a63d16fd575066d91caf8dd74d",
+          "hash": "93c7f1cc89bbc02bf5932ae6244ebfb8d689b67e",
           "author_name": "Xie Bo",
           "author_email": "xb@ultrarisc.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration",
           "insertions": 0,
           "deletions": 0,
@@ -45004,10 +45004,10 @@
           ]
         },
         {
-          "hash": "ec776fc3d7f1724d654ab92f13767fe5aac00192",
+          "hash": "aba66994bf386cdbb5aa320cd78870838d84a8fe",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -45020,10 +45020,10 @@
           ]
         },
         {
-          "hash": "a825adc3e4b725dbcfe50bc06978739399ea2a82",
+          "hash": "8e3faa1fcbdff090c746d2d081076170d5f56098",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:19 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -54762,10 +54762,10 @@
       "deletions": 64934,
       "commits": [
         {
-          "hash": "ec776fc3d7f1724d654ab92f13767fe5aac00192",
+          "hash": "aba66994bf386cdbb5aa320cd78870838d84a8fe",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:20 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -54778,10 +54778,10 @@
           ]
         },
         {
-          "hash": "a825adc3e4b725dbcfe50bc06978739399ea2a82",
+          "hash": "8e3faa1fcbdff090c746d2d081076170d5f56098",
           "author_name": "Jiakai Xu",
           "author_email": "jiakaipeanut@gmail.com",
-          "date": "2026-12-12 17:09:12 +0800",
+          "date": "2026-12-13 15:18:19 +0800",
           "subject": "[DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_attr()",
           "insertions": 0,
           "deletions": 0,
@@ -65053,7 +65053,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12 17:08:15",
+  "generated_at": "2026-12-13 15:17:10",
   "main_branch": "rvck-6.6",
   "main_commit": "b420239d",
   "start_tag": "v6.6.161"
