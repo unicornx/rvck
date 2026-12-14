@@ -4,7 +4,7 @@
 <p><strong>📊 统计信息</strong></p>
 <ul>
 <li><strong>贡献提交数</strong>: 579</li>
-<li><strong>统计时间</strong>: 2026-12-13 15:17:10</li>
+<li><strong>统计时间</strong>: 2026-12-14 15:21:11</li>
 <li><strong>主分支</strong>: rvck-6.6</li>
 <li><strong>起始标签</strong>: v6.6.161</li>
 </ul>
@@ -18,9 +18,9 @@
 
 | 提交哈希 | 日期 | 原始作者 | 标题 |
 |----------|------|----------|------|
-| [31cd373a](https://github.com/unicornx/rvck/commit/31cd373a02120150e8e946fbd6e7a76b81c745b3) | 2026-12-13 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches |
-| [2bfce018](https://github.com/unicornx/rvck/commit/2bfce01842a538186459d23170f1e59098ccd538) | 2026-12-13 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit |
-| [66162e79](https://github.com/unicornx/rvck/commit/66162e791389554cdc47093af1e466eed34e85c6) | 2026-12-13 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config |
+| [c62ce03d](https://github.com/unicornx/rvck/commit/c62ce03deaf1bec636ebc296a4d88253cdf07144) | 2026-12-14 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches |
+| [f9575aec](https://github.com/unicornx/rvck/commit/f9575aecfdbdf480b2baf8f54d940310c9f9ac80) | 2026-12-14 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit |
+| [cfbde4ed](https://github.com/unicornx/rvck/commit/cfbde4ed4206ce1c97c7701488ddeb6fcd40fbe2) | 2026-12-14 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config |
 | [849f8929](https://github.com/unicornx/rvck/commit/849f8929ef13fe8377297e888f264b0496459524) | 2025-09-10 | Chen Pei | ACPI: SPCR: Add support for DBG2 RISC-V SBI port subtype |
 | [c14fdee9](https://github.com/unicornx/rvck/commit/c14fdee9e5e6aaa8fb73a7d911eb6f8bfeebc43f) | 2025-10-24 | Punit Agrawal | ACPI: SPCR: Check for table version when using precise baudrate |
 | [16e749be](https://github.com/unicornx/rvck/commit/16e749be4492115729957b75911e872c184f418b) | 2025-09-13 | Chen Pei | ACPI: SPCR: Support Precise Baud Rate field |
@@ -608,5 +608,5 @@
 
 ---
 
-*本页面最后更新于 2026-12-13 15:17:10*
+*本页面最后更新于 2026-12-14 15:21:11*
 *数据来源: 主分支 rvck-6.6@b420239d*
