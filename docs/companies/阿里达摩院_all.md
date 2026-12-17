@@ -4,7 +4,7 @@
 <p><strong>📊 统计信息</strong></p>
 <ul>
 <li><strong>贡献提交数</strong>: 429</li>
-<li><strong>统计时间</strong>: 2026-12-17 07:44:09</li>
+<li><strong>统计时间</strong>: 2026-12-18 05:44:50</li>
 <li><strong>主分支</strong>: rvck-6.6</li>
 <li><strong>起始标签</strong>: v6.6.161</li>
 </ul>
@@ -18,9 +18,9 @@
 
 | 提交哈希 | 日期 | 原始作者 | 标题 |
 |----------|------|----------|------|
-| [8268b611](https://github.com/unicornx/rvck/commit/8268b611825f0e94cf6d14111a467d525ed4a015) | 2026-12-17 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration |
-| [b49f8dec](https://github.com/unicornx/rvck/commit/b49f8decc84ccab03f9be2595d48fbe7e0aa50f9) | 2026-12-17 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_a... |
-| [bb3f747f](https://github.com/unicornx/rvck/commit/bb3f747f791406e9e8577d728eb7adc62c23e70b) | 2026-12-17 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_at... |
+| [08251c89](https://github.com/unicornx/rvck/commit/08251c89fc8a5476c28e402618c1d21c548a99c6) | 2026-12-18 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration |
+| [ff81f6af](https://github.com/unicornx/rvck/commit/ff81f6af992c0be9d7162ff2f7163a1108066d69) | 2026-12-18 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_a... |
+| [73084fc7](https://github.com/unicornx/rvck/commit/73084fc7b9f061f7541b6f7d5ae26f92c9fafdee) | 2026-12-18 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_at... |
 | [4990a7ac](https://github.com/unicornx/rvck/commit/4990a7ac83b0fb736df2e77da5929771a42dd728) | 2026-10-29 | Zhiguo Zhu | riscv: dts: zhihe: separate device tree nodes with empty lines |
 | [bee6abbe](https://github.com/unicornx/rvck/commit/bee6abbe063bdd6f63dda26cd1d3a20ace4bcb6d) | 2026-10-22 | Zhiguo Zhu | riscv: dts: zhihe: fix UART pinctrl on Melon Pi and EVB |
 | [317d88e3](https://github.com/unicornx/rvck/commit/317d88e3d7bea228ca621e1d897ccb86004fe6ac) | 2026-10-22 | Zhiguo Zhu | riscv: dts: zhihe: enable second GMAC on Melon Pi |
@@ -458,5 +458,5 @@
 
 ---
 
-*本页面最后更新于 2026-12-17 07:44:09*
+*本页面最后更新于 2026-12-18 05:44:50*
 *数据来源: 主分支 rvck-6.6@b420239d*
