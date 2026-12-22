@@ -4,7 +4,7 @@
 <p><strong>📊 统计信息</strong></p>
 <ul>
 <li><strong>贡献提交数</strong>: 484</li>
-<li><strong>统计时间</strong>: 2026-12-21 15:05:11</li>
+<li><strong>统计时间</strong>: 2026-12-22 08:00:00</li>
 <li><strong>主分支</strong>: rvck-6.6</li>
 <li><strong>起始标签</strong>: v6.6.163</li>
 </ul>
@@ -18,9 +18,9 @@
 
 | 提交哈希 | 日期 | 原始作者 | 标题 |
 |----------|------|----------|------|
-| [04533dfb](https://github.com/unicornx/rvck/commit/04533dfbc17b3b1b4503357b302ea6b4058ae41a) | 2026-12-21 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration |
-| [b049f157](https://github.com/unicornx/rvck/commit/b049f157adc15ed9e776df025e20df914a50c0c5) | 2026-12-21 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_a... |
-| [51d6e0d3](https://github.com/unicornx/rvck/commit/51d6e0d3a5fa2fe955f8cc4193dc26e80137aa11) | 2026-12-21 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_at... |
+| [8877ac70](https://github.com/unicornx/rvck/commit/8877ac7020bbcadc3163d2c86fddead61e06cdb1) | 2026-12-22 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration |
+| [923cf233](https://github.com/unicornx/rvck/commit/923cf233ef3631464d84a5a46dbf8c188363446f) | 2026-12-22 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_a... |
+| [d3a553dc](https://github.com/unicornx/rvck/commit/d3a553dce4acf9dc4592b95bab0562d3da39f5ef) | 2026-12-22 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_at... |
 | [a216a86e](https://github.com/unicornx/rvck/commit/a216a86ea62fda9e3ec82f669ee59088cdc967b4) | 2026-11-26 | Dong Yan | riscv: rvck_defconfig: enable DesignWare PCIe PMU module |
 | [8960b88b](https://github.com/unicornx/rvck/commit/8960b88b5ab4dcb099ea033901bd43f7991c95a0) | 2026-11-04 | Dong Yan | perf/dwc_pcie: Clear lane event bitmap before group validation |
 | [5a52db5e](https://github.com/unicornx/rvck/commit/5a52db5e435d3837320170390c257248458832fe) | 2025-09-23 | Ilkka Koskinen | perf/dwc_pcie: Fix use of uninitialized variable |
@@ -513,5 +513,5 @@
 
 ---
 
-*本页面最后更新于 2026-12-21 15:05:11*
+*本页面最后更新于 2026-12-22 08:00:00*
 *数据来源: 主分支 rvck-6.6@4b82f0e0*
