@@ -1,12 +1,12 @@
 # 阿里达摩院 提交列表（纯文本视图）
 # 共 484 个提交
-# 生成时间: 2026-12-27 05:20:27
+# 生成时间: 2026-12-28 05:51:14
 #
 # 格式: 提交哈希 | 日期 | 原始作者 | 标题
 ------------------------------------------------------------------------------------------------------------------------
-38312917 | 2026-12-27 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration
-97f369df | 2026-12-27 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_attr()
-9d335364 | 2026-12-27 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_attr()
+f2bf0ac0 | 2026-12-28 | Xie Bo | [DROPPED] RISC-V: KVM: Serialize IMSIC attributes with vCPU migration
+6a1154f7 | 2026-12-28 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_has_attr()
+0398f0ae | 2026-12-28 | Jiakai Xu | [DROPPED] RISC-V: KVM: Fix null pointer dereference in kvm_riscv_aia_imsic_rw_attr()
 a216a86e | 2026-11-26 | Dong Yan | riscv: rvck_defconfig: enable DesignWare PCIe PMU module
 8960b88b | 2026-11-04 | Dong Yan | perf/dwc_pcie: Clear lane event bitmap before group validation
 5a52db5e | 2025-09-23 | Ilkka Koskinen | perf/dwc_pcie: Fix use of uninitialized variable
