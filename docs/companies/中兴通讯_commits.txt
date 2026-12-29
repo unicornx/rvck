@@ -1,12 +1,12 @@
 # 中兴通讯 提交列表（纯文本视图）
 # 共 638 个提交
-# 生成时间: 2026-12-29 09:27:02
+# 生成时间: 2026-12-30 07:01:25
 #
 # 格式: 提交哈希 | 日期 | 原始作者 | 标题
 ------------------------------------------------------------------------------------------------------------------------
-643cf158 | 2026-12-29 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches
-a975d170 | 2026-12-29 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit
-602fbd9a | 2026-12-29 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config
+3a415989 | 2026-12-30 | Ben Dooks | [DROPPED] riscv: save the SR_SUM status over switches
+d6ded1b7 | 2026-12-30 | Atish Patra | [DROPPED] RISC-V: KVM: Teardown riscv specific bits after kvm_exit
+00644d5c | 2026-12-30 | Mayuresh Chitale | [DROPPED] RISC-V: KVM: Add kvm_vcpu_config
 baa49018 | 2023-09-07 | Song Shuai | riscv: kexec: Remove -fPIE for PURGATORY_CFLAGS
 ea05220a | 2023-09-07 | Song Shuai | riscv: kexec: Cleanup riscv_kexec_relocate
 96b05ed9 | 2025-06-06 | Kuan-Wei Chiu | riscv: optimize gcd() performance on RISC-V without Zbb extension
